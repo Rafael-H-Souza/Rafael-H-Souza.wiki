@@ -1,6 +1,5 @@
 
-
-# **Software Analyst and Developer | Junior Developer | Technical Support Specialist**
+ **Software Analyst and Developer | Junior Developer | Technical Support Specialist**
 
 # Welcome to the Rafael-H-Souza Wiki!
 This wiki serves as a repository for documenting my professional journey, projects, and technical expertise in the field of software development.
