@@ -1,3 +1,9 @@
+
+
+# Rafael Henrique de Souza
+
+**Software Analyst and Developer | Junior Developer | Technical Support Specialist**
+
 # Welcome to the Rafael-H-Souza Wiki!
 This wiki serves as a repository for documenting my professional journey, projects, and technical expertise in the field of software development.
 
@@ -13,13 +19,13 @@ I am a dedicated software developer with a strong background in system analysis 
 
 ## Education
 **Bachelor's Degree in Computer Science**  
-UniAnchieta | Jundiaí, São Paulo, Brazil 
+UniAnchieta | Jundiaí, São Paulo, Brazil
 
 **Technologist in Systems Analysis and Development**  
-Universidade Paulista (UNIP) | Jundiaí, São Paulo, Brazil 
+Universidade Paulista (UNIP) | Jundiaí, São Paulo, Brazil
 
 ## Professional Experience
-### Junior Developer 
+### Junior Developer
 - Led the implementation of system integrations and conducted thorough requirement analyses.
 - Addressed and resolved incidents, optimizing business processes for enhanced efficiency.
 - Customized and developed solutions within the Oracle JD Edwards ERP system.
@@ -34,7 +40,7 @@ Universidade Paulista (UNIP) | Jundiaí, São Paulo, Brazil
 - Delivered support for internal systems, troubleshooting and resolving technical issues.
 - Assisted in automating processes and analyzing data to support business operations.
 
-### Production Planning Technician 
+### Production Planning Technician
 - Managed production schedules, ensuring effective control over deadlines and demand fulfillment.
 - Analyzed production data to identify opportunities for process improvements.
 
